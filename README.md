@@ -2,7 +2,7 @@
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDMyZDd1M2YyY2QyOWc2bTlqOGU4M2k1ZnFiamR5dXNwbnN5dDc2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HgwGsXF0aiGY/giphy.webp" />
 
-- I’ve been developing applications with React for over 4 years. 
+- I’ve been developing applications with React for over 5 years. 
 - I prefer being on the cutting edge of development, encountering challenges first and finding solutions for them.
 - I'm constantly improving my development skills. In my free time, I enjoy traveling, going to the gym, running, and snowboarding.
 
