@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" width="860" height="404" role="img" aria-label="Stack as a React DevTools tree. Frontend: React, TypeScript, Astro. Backend: Node.js, NestJS. DevOps: Docker, PM2. Learning: web security, Go, Python.">
+<title>Components
+</title>
+<style>
+:root{--ti:#f6f8fa;--co:#fff;--pr:#f6f8fa;--bo:#d0d7de;--tx:#1f2328;--mu:#59636e;--fa:#8c959f;--ln:#f6f8fa;--k:#cf222e;--s:#0a3069;--p:#0550ae;--t:#953800;--f:#8250df;--g:#116329;--ac:#0969da;--a2:#8250df;--gr:#1a7f37;--sk:#e3e8ee;--ch:#ddf4ff;--cs:#b6e3ff;--ct:#0550ae;--st:#0969da}
+@media(prefers-color-scheme:dark){:root{--ti:#010409;--co:#0d1117;--pr:#161b22;--bo:#30363d;--tx:#e6edf3;--mu:#9198a1;--fa:#6e7681;--ln:#161b22;--k:#ff7b72;--s:#a5d6ff;--p:#79c0ff;--t:#ffa657;--f:#d2a8ff;--g:#7ee787;--ac:#4493f8;--a2:#a371f7;--gr:#3fb950;--sk:#2a313c;--ch:#1f2a3a;--cs:#2f4a6e;--ct:#c9d1d9;--st:#1f6feb}
+}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.u{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.Fti{fill:var(--ti)}
+.Fco{fill:var(--co)}
+.Fpr{fill:var(--pr)}
+.Fbo{fill:var(--bo)}
+.Ftx{fill:var(--tx)}
+.Fmu{fill:var(--mu)}
+.Ffa{fill:var(--fa)}
+.Fln{fill:var(--ln)}
+.Fk{fill:var(--k)}
+.Fs{fill:var(--s)}
+.Fp{fill:var(--p)}
+.Ft{fill:var(--t)}
+.Ff{fill:var(--f)}
+.Fg{fill:var(--g)}
+.Fac{fill:var(--ac)}
+.Fa2{fill:var(--a2)}
+.Fgr{fill:var(--gr)}
+.Fsk{fill:var(--sk)}
+.Fch{fill:var(--ch)}
+.Fcs{fill:var(--cs)}
+.Fct{fill:var(--ct)}
+.Fst{fill:var(--st)}
+.Sbo{stroke:var(--bo)}
+.Sac{stroke:var(--ac)}
+.Sfa{stroke:var(--fa)}
+.Smu{stroke:var(--mu)}
+.Sgr{stroke:var(--gr)}
+.Sa2{stroke:var(--a2)}
+.n{fill:none}
+@keyframes sel{0%,22.5%{transform:translateY(0px)}
+25%,47.5%{transform:translateY(80px)}
+50%,72.5%{transform:translateY(140px)}
+75%,97.5%{transform:translateY(200px)}
+100%{transform:none}
+}
+.sel{animation:sel 12s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes p0{0%,22.5%{opacity:1}
+25%,97.5%{opacity:0}
+100%{opacity:1}
+}
+.p0{opacity:1;animation:p0 12s linear infinite}
+@keyframes p1{0%,22.5%{opacity:0}
+25%,47.5%{opacity:1}
+50%,100%{opacity:0}
+}
+.p1{opacity:0;animation:p1 12s linear infinite}
+@keyframes p2{0%,47.5%{opacity:0}
+50%,72.5%{opacity:1}
+75%,100%{opacity:0}
+}
+.p2{opacity:0;animation:p2 12s linear infinite}
+@keyframes p3{0%,72.5%{opacity:0}
+75%,97.5%{opacity:1}
+100%,100%{opacity:0}
+}
+.p3{opacity:0;animation:p3 12s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}
+}
+</style>
+<clipPath id="w">
+<rect x="1" y="1" width="858" height="402" rx="12"/>
+</clipPath>
+<g clip-path="url(#w)">
+<rect width="860" height="404" class="Fco"/>
+<rect x="400" y="36" width="460" height="404" class="Fpr"/>
+<rect width="860" height="36" class="Fti"/>
+<path d="M0 36.5H860M0 70.5H860M400.5 36V404M60.5 10v16" class="n Sbo"/>
+<g class="n Sfa" stroke-width="1.3">
+<rect x="16" y="12" width="12" height="12" rx="1.5" stroke-dasharray="2.5 1.8"/>
+<path d="M23 19l6 6M23 19h4M23 19v4" stroke-linecap="round"/>
+<rect x="40" y="11" width="9" height="14" rx="2"/>
+</g>
+<g class="u Fmu" font-size="12">
+<text x="74" y="23">Elements</text>
+<text x="148.8" y="23">Console</text>
+<text x="217" y="23">Sources</text>
+<text x="285.2" y="23">Network</text>
+<text x="484.4" y="23">Profiler</text>
+</g>
+<g transform="translate(360.4 18.5) scale(0.95)" fill="none" stroke="#58c4dc" stroke-width="1.1">
+<ellipse rx="7" ry="2.7"/>
+<ellipse rx="7" ry="2.7" transform="rotate(60)"/>
+<ellipse rx="7" ry="2.7" transform="rotate(120)"/>
+<circle r="1.3" fill="#58c4dc" stroke="none"/>
+</g>
+<text x="372.4" y="23" class="u Ftx" font-size="12" font-weight="600">Components</text>
+<path d="M349.4 35h96" class="Sac" stroke-width="2"/>
+<g transform="translate(472.4 18.5) scale(0.95)" fill="none" class="Sfa" stroke-width="1.1">
+<ellipse rx="7" ry="2.7"/>
+<ellipse rx="7" ry="2.7" transform="rotate(60)"/>
+<ellipse rx="7" ry="2.7" transform="rotate(120)"/>
+<circle r="1.3" style="fill:var(--fa)" stroke="none"/>
+</g>
+<g class="Ffa">
+<circle cx="838" cy="12" r="1.4"/>
+<circle cx="838" cy="18" r="1.4"/>
+<circle cx="838" cy="24" r="1.4"/>
+</g>
+<g class="n Sfa" stroke-width="1.4">
+<circle cx="22" cy="52" r="5"/>
+<path d="M25.6 55.6l4 4" stroke-linecap="round"/>
+<circle cx="378" cy="53" r="2.6"/>
+<circle cx="378" cy="53" r="6" stroke-dasharray="2.2 2.2"/>
+</g>
+<text x="38" y="57" class="u Ffa" font-size="12">Search (text or /regex/)</text>
+<g class="sel Fac">
+<rect y="102" width="400" height="20" fill-opacity=".2"/>
+<rect y="102" width="3" height="20"/>
+</g>
+<g class="m" font-size="12.5">
+<path d="M18 90h8l-4 5z" class="Ffa"/>
+<text x="32" y="96.5" class="Ff" font-weight="600">Dmitry</text>
+<path d="M36 110h8l-4 5z" class="Ffa"/>
+<text x="50" y="116.5" class="Fp" font-weight="600">Frontend</text>
+<rect x="119.6" y="106" width="36.4" height="13" rx="3" class="Fsk"/>
+<text x="137.8" y="116" text-anchor="middle" class="u Fmu" font-size="10">main</text>
+<text x="68" y="136.5" class="Ftx">React</text>
+<text x="68" y="156.5" class="Ftx">TypeScript</text>
+<text x="68" y="176.5" class="Ftx">Astro</text>
+<path d="M36 190h8l-4 5z" class="Ffa"/>
+<text x="50" y="196.5" class="Fp" font-weight="600">Backend</text>
+<text x="68" y="216.5" class="Ftx">NodeJS</text>
+<text x="68" y="236.5" class="Ftx">NestJS</text>
+<path d="M36 250h8l-4 5z" class="Ffa"/>
+<text x="50" y="256.5" class="Fp" font-weight="600">DevOps</text>
+<text x="68" y="276.5" class="Ftx">Docker</text>
+<text x="68" y="296.5" class="Ftx">PM2</text>
+<path d="M36 310h8l-4 5z" class="Ffa"/>
+<text x="50" y="316.5" class="Fp" font-weight="600">Learning</text>
+<rect x="119.6" y="306" width="29.8" height="13" rx="3" class="Fsk"/>
+<text x="134.5" y="316" text-anchor="middle" class="u Fmu" font-size="10">now</text>
+<text x="68" y="336.5" class="Ftx">WebSecurity</text>
+<text x="68" y="356.5" class="Ftx">Go</text>
+<text x="68" y="376.5" class="Ftx">Python</text>
+</g>
+<g class="n Sfa" stroke-width="1.3">
+<path d="M786 53q6-6 12 0q-6 6-12 0z"/>
+<circle cx="792" cy="53" r="1.8"/>
+<path d="M814 48l-4 5l4 5M822 48l4 5l-4 5" stroke-linecap="round"/>
+</g>
+<g class="p0">
+<text x="420" y="58" class="m Fp" font-size="14" font-weight="600">Frontend</text>
+<text x="420" y="94" class="u Fmu" font-size="11" font-weight="600">props</text>
+<text x="434" y="116" class="m" font-size="12.5"><tspan class="Fp">experience</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;5+ years&quot;</tspan></text>
+<text x="434" y="137" class="m" font-size="12.5"><tspan class="Fp">stack</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">[&quot;React&quot;, &quot;TypeScript&quot;, &quot;Astro&quot;]</tspan></text>
+<text x="434" y="158" class="m" font-size="12.5"><tspan class="Fp">mainLanguage</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;TypeScript&quot;</tspan></text>
+<path d="M400 174.5H860" class="Sbo"/>
+<text x="420" y="193" class="u Fmu" font-size="11" font-weight="600">rendered by</text>
+<g transform="translate(434 204.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="215" class="u Fac" font-size="12.5">drozdovdn.github.io</text>
+<g transform="translate(434 225.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="236" class="u Fac" font-size="12.5">middle.messenger.praktikum.yandex</text>
+<g transform="translate(434 246.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="257" class="u Fac" font-size="12.5">Queenstown-praktikum/imadjinarium</text>
+</g>
+<g class="p1">
+<text x="420" y="58" class="m Fp" font-size="14" font-weight="600">Backend</text>
+<text x="420" y="94" class="u Fmu" font-size="11" font-weight="600">props</text>
+<text x="434" y="116" class="m" font-size="12.5"><tspan class="Fp">runtime</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;Node.js&quot;</tspan></text>
+<text x="434" y="137" class="m" font-size="12.5"><tspan class="Fp">framework</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;NestJS&quot;</tspan></text>
+<text x="434" y="158" class="m" font-size="12.5"><tspan class="Fp">language</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;TypeScript&quot;</tspan></text>
+<path d="M400 174.5H860" class="Sbo"/>
+<text x="420" y="193" class="u Fmu" font-size="11" font-weight="600">rendered by</text>
+<g transform="translate(434 204.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="215" class="u Fac" font-size="12.5">kupipodariday-backend</text>
+<g transform="translate(434 225.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="236" class="u Fac" font-size="12.5">nodejs-mesto-project</text>
+<g transform="translate(434 246.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="257" class="u Fac" font-size="12.5">nestjs-lern</text>
+</g>
+<g class="p2">
+<text x="420" y="58" class="m Fp" font-size="14" font-weight="600">DevOps</text>
+<text x="420" y="94" class="u Fmu" font-size="11" font-weight="600">props</text>
+<text x="434" y="116" class="m" font-size="12.5"><tspan class="Fp">tools</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">[&quot;Docker&quot;, &quot;Docker Compose&quot;, &quot;PM2&quot;]</tspan></text>
+<text x="434" y="137" class="m" font-size="12.5"><tspan class="Fp">deploy</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;automated with PM2&quot;</tspan></text>
+<path d="M400 153.5H860" class="Sbo"/>
+<text x="420" y="172" class="u Fmu" font-size="11" font-weight="600">rendered by</text>
+<g transform="translate(434 183.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="194" class="u Fac" font-size="12.5">nodejs-docker-and-compose</text>
+<g transform="translate(434 204.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="215" class="u Fac" font-size="12.5">nodejs-pm2-deploy</text>
+<g transform="translate(434 225.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="236" class="u Fac" font-size="12.5">web-plus-pm2-deploy</text>
+</g>
+<g class="p3">
+<text x="420" y="58" class="m Fp" font-size="14" font-weight="600">Learning</text>
+<text x="420" y="94" class="u Fmu" font-size="11" font-weight="600">props</text>
+<text x="434" y="116" class="m" font-size="12.5"><tspan class="Fp">topics</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">[&quot;Web Security&quot;, &quot;Go&quot;, &quot;Python&quot;]</tspan></text>
+<text x="434" y="137" class="m" font-size="12.5"><tspan class="Fp">practice</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;NeetCode / LeetCode&quot;</tspan></text>
+<text x="434" y="158" class="m" font-size="12.5"><tspan class="Fp">status</tspan><tspan class="Ftx">: </tspan><tspan class="Fs">&quot;in progress&quot;</tspan></text>
+<path d="M400 174.5H860" class="Sbo"/>
+<text x="420" y="193" class="u Fmu" font-size="11" font-weight="600">rendered by</text>
+<g transform="translate(434 204.5)" class="n Sfa" stroke-width="1.2" stroke-linejoin="round">
+<path d="M1 1.5a1.5 1.5 0 0 1 1.5-1.5H10V9H2.5A1.5 1.5 0 0 0 1 10.5ZM1 10.5a1.5 1.5 0 0 0 1.5 1.5H4M6 11v2.5l1.2-.9l1.2.9V11"/>
+</g>
+<text x="452" y="215" class="u Fac" font-size="12.5">neetcode-submissions</text>
+</g>
+<circle cx="798" cy="386" r="3" class="Fsk"/>
+<circle cx="798" cy="386" r="3" class="Fac p0"/>
+<circle cx="812" cy="386" r="3" class="Fsk"/>
+<circle cx="812" cy="386" r="3" class="Fac p1"/>
+<circle cx="826" cy="386" r="3" class="Fsk"/>
+<circle cx="826" cy="386" r="3" class="Fac p2"/>
+<circle cx="840" cy="386" r="3" class="Fsk"/>
+<circle cx="840" cy="386" r="3" class="Fac p3"/>
+<text x="420" y="390" class="u Ffa" font-size="11">source: public repos on github.com/drozdovdn</text>
+</g>
+<rect x=".5" y=".5" width="859" height="403" rx="12" class="n Sbo"/>
+</svg>
