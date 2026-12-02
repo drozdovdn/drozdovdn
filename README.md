@@ -1,20 +1,44 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Hello+everyone%2C+I'm+a+frontend+developer.)](https://git.io/typing-svg)
+<img src="./assets/hero.svg" width="100%" alt="Dmitry — Frontend Developer. React, TypeScript, Node.js. Currently learning web security.">
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDMyZDd1M2YyY2QyOWc2bTlqOGU4M2k1ZnFiamR5dXNwbnN5dDc2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HgwGsXF0aiGY/giphy.webp" />
+<p align="center">
+  <a href="https://drozdovdn.github.io/"><code>🌐 drozdovdn.github.io</code></a>&nbsp;
+  <a href="mailto:drozdov.dn29@gmail.com"><code>✉️ drozdov.dn29@gmail.com</code></a>&nbsp;
+  <a href="https://leetcode.com/u/drozdovdn/"><code>🧩 LeetCode</code></a>
+</p>
 
-- I’ve been developing applications with React for over 5 years. 
-- I prefer being on the cutting edge of development, encountering challenges first and finding solutions for them.
-- I'm constantly improving my development skills. In my free time, I enjoy traveling, going to the gym, running, and snowboarding.
+<br>
 
----
+Hi! I'm **Dmitry** — a frontend developer with **5+ years** of building interfaces in **React** and **TypeScript**.
+I like being on the cutting edge: running into new problems first and figuring out how to solve them.
+Lately I've also been learning **web security** — to build things that are not only fast and polished, but safe too.
 
-| ![](https://leetcard.jacoblin.cool/drozdovdn?theme=dark&ext=activity)    | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=drozdovdn&layout=compact&theme=radical)  |
-|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+<br>
 
+<img src="./assets/stack.svg" width="100%" alt="Stack as a React DevTools tree. Frontend: React, TypeScript, Astro. Backend: Node.js, NestJS. DevOps: Docker, Docker Compose, PM2. Learning now: web security, Go, Python.">
 
+<details>
+<summary><b>🗂 Where to see it in code</b></summary>
+<br>
 
-[//]: <> "![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=drozdovdn&show_icons=true&theme=radical)"
+| Group | Public repos |
+|---|---|
+| Frontend | [drozdovdn.github.io](https://github.com/drozdovdn/drozdovdn.github.io) · [middle.messenger.praktikum.yandex](https://github.com/drozdovdn/middle.messenger.praktikum.yandex) · [imadjinarium](https://github.com/Queenstown-praktikum/imadjinarium) |
+| Backend | [kupipodariday-backend](https://github.com/drozdovdn/kupipodariday-backend) · [nodejs-mesto-project](https://github.com/drozdovdn/nodejs-mesto-project) · [nestjs-lern](https://github.com/drozdovdn/nestjs-lern) |
+| DevOps | [nodejs-docker-and-compose](https://github.com/drozdovdn/nodejs-docker-and-compose) · [nodejs-pm2-deploy](https://github.com/drozdovdn/nodejs-pm2-deploy) · [web-plus-pm2-deploy](https://github.com/drozdovdn/web-plus-pm2-deploy) |
+| Learning | [neetcode-submissions](https://github.com/drozdovdn/neetcode-submissions) |
 
----
- #### Всегда пишите код так, будто сопровождать его будет склонный к насилию психопат, который знает, где вы живёте.
----
+</details>
+
+<details>
+<summary><b>📈 More numbers</b></summary>
+<br>
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=drozdovdn&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages">
+  <a href="https://leetcode.com/u/drozdovdn/"><img height="165" src="https://leetcard.jacoblin.cool/drozdovdn?theme=transparent&font=Inter&border=0" alt="LeetCode"></a>
+</p>
+</details>
+
+```js
+// Всегда пишите код так, будто сопровождать его будет склонный к насилию психопат,
+// который знает, где вы живёте.                                  — John F. Woods
+```
